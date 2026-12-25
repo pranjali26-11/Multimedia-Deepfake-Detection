@@ -1,0 +1,34 @@
+{
+  "input_size": [
+    224,
+    224
+  ],
+  "color_mode": "RGB",
+  "imagenet_normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "note": "Standard default for transfer learning with pretrained PyTorch backbones."
+  },
+  "training_split_normalization": {
+    "mean": [
+      0.521195,
+      0.426396,
+      0.381288
+    ],
+    "std": [
+      0.27539,
+      0.250163,
+      0.250893
+    ],
+    "images_used": 4525,
+    "note": "Computed strictly from the training split only to avoid data leakage."
+  }
+}

@@ -1,0 +1,43 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary uploaded images (never commit user media)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Large trained model artefacts (use Git LFS or external release link)
+backend/models/*.pth
+backend/models/*.pt
+backend/models/*.onnx
+training/outputs/*.pth
+training/outputs/*.pt
+
+# Raw & processed datasets (keep folder placeholders & scripts in Git)
+dataset/raw/real/*
+!dataset/raw/real/.gitkeep
+dataset/raw/fake/*
+!dataset/raw/fake/.gitkeep
+dataset/processed/train/real/*
+!dataset/processed/train/real/.gitkeep
+dataset/processed/train/fake/*
+!dataset/processed/train/fake/.gitkeep
+dataset/processed/validation/real/*
+!dataset/processed/validation/real/.gitkeep
+dataset/processed/validation/fake/*
+!dataset/processed/validation/fake/.gitkeep
+dataset/processed/test/real/*
+!dataset/processed/test/real/.gitkeep
+dataset/processed/test/fake/*
+!dataset/processed/test/fake/.gitkeep
+dataset/processed/_staged/
+dataset/_downloads/
+
+# Environment variables & editor files
+.env
+.vscode/
+.DS_Store
+Thumbs.db

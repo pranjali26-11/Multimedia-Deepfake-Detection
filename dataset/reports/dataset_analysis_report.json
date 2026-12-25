@@ -1,0 +1,58 @@
+{
+  "total_raw_files_scanned": 6649,
+  "total_accepted_images": 6465,
+  "real_image_count": 3133,
+  "fake_image_count": 3332,
+  "corrupted_image_count": 0,
+  "duplicate_image_count": 184,
+  "total_rejected_files": 184,
+  "rejected_by_reason": {
+    "NEAR_DUPLICATE": 184
+  },
+  "original_dimensions": {
+    "width_px": {
+      "min": 256,
+      "max": 256,
+      "mean": 256.0,
+      "median": 256.0
+    },
+    "height_px": {
+      "min": 256,
+      "max": 256,
+      "mean": 256.0,
+      "median": 256.0
+    }
+  },
+  "processed_size": [
+    224,
+    224
+  ],
+  "original_formats": {
+    "JPEG": 6465
+  },
+  "original_color_modes": {
+    "RGB": 6465
+  },
+  "split_distribution": {
+    "train": {
+      "real": 2193,
+      "fake": 2332
+    },
+    "validation": {
+      "real": 470,
+      "fake": 500
+    },
+    "test": {
+      "real": 470,
+      "fake": 500
+    }
+  },
+  "totals_by_split": {
+    "train": 4525,
+    "validation": 970,
+    "test": 970
+  },
+  "normalization_config_path": "normalization_config.json",
+  "distribution_chart_path": "class_distribution.png",
+  "disclaimer": "Benchmark dataset statistics and future validation accuracy do not guarantee real-world deepfake detection reliability against unseen generators, heavy compression, or out-of-domain media."
+}

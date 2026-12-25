@@ -1,0 +1,3 @@
+# Temporary upload staging folder.
+# Uploaded images are saved with random UUID filenames during validation/inference
+# and automatically deleted in a finally block after every request.

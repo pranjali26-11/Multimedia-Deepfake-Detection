@@ -1,0 +1,8 @@
+# Stage 3: Dataset Preprocessing & Analysis Dependencies
+# Lightweight and compatible with both local Windows Python and Google Colab.
+Pillow>=10.0,<13.0
+numpy>=1.24,<3.0
+matplotlib>=3.7,<4.0
+
+# Optional: Kaggle CLI for downloading public datasets directly in Colab or terminal
+# kaggle>=1.6

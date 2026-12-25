@@ -1,0 +1,3 @@
+# Place your trained PyTorch model weights here in the model-training stage.
+# Default expected filename: deepfake_model.pth (configurable via MODEL_PATH env var).
+# Do not commit large model binary files directly to Git unless using Git LFS.

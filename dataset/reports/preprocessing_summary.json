@@ -1,0 +1,25 @@
+{
+  "input_size": [
+    224,
+    224
+  ],
+  "output_format": "jpg",
+  "dhash_threshold": 4,
+  "group_by_subfolder": false,
+  "group_regex_pattern": null,
+  "max_per_class": null,
+  "raw_file_count_total": 6649,
+  "raw_file_count_by_class": {
+    "real": 3149,
+    "fake": 3500
+  },
+  "accepted_count_total": 6465,
+  "accepted_count_by_class": {
+    "real": 3133,
+    "fake": 3332
+  },
+  "rejected_count_total": 184,
+  "rejected_count_by_reason": {
+    "NEAR_DUPLICATE": 184
+  }
+}

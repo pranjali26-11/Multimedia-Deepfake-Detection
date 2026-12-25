@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Multimedia Deepfake Detection System</title>
+  <meta name="description" content="Project overview, problem statement, proposed solution, technology stack, model information, dataset status, limitations, and responsible AI disclaimer.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/shield-scan.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Animated Ambient Background (decorative only) -->
+  <div class="bg-scene" aria-hidden="true">
+    <canvas id="ambientCanvas" class="ambient-canvas"></canvas>
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+    <div class="bg-geo bg-geo-1"></div>
+    <div class="bg-geo bg-geo-2"></div>
+    <div class="bg-geo bg-geo-3"></div>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icons/shield-scan.svg" alt="" width="34" height="34" class="brand-icon">
+        <span class="brand-title">Multimedia Deepfake Detection System</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Analyse</a>
+          <a href="about.html" class="nav-link is-active" aria-current="page">About</a>
+        </nav>
+        <span class="badge-guest" title="Guest Mode — no account or sign-in required">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 9.9-1"></path>
+          </svg>
+          <span>No login required</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <section class="hero-section hero-compact animate-in" aria-labelledby="about-title">
+      <div>
+        <span class="hero-eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>Project Documentation &middot; B.Tech Final Year</span>
+        </span>
+        <h1 id="about-title" class="page-title">
+          About <span class="gradient-text">This Project</span>
+        </h1>
+        <p class="page-subtitle">Overview, problem statement, architecture, model status, and important limitations of the four-week image-only MVP.</p>
+      </div>
+    </section>
+
+    <div class="about-grid">
+      <!-- 1. Project Overview -->
+      <section class="card panel animate-in delay-1" aria-labelledby="overview-heading">
+        <h2 id="overview-heading" class="about-card-title">
+          <span class="about-icon-badge" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+          </span>
+          <span>Project Overview</span>
+        </h2>
+        <p class="about-copy">
+          The <strong>Multimedia Deepfake Detection System</strong> is a final-year B.Tech AI/ML project built as a focused four-week minimum viable product (MVP). It helps general users, students, teachers, journalists, media professionals, and cybersecurity practitioners run a quick initial AI check on suspicious images without requiring technical expertise or a user account.
+        </p>
+        <p class="about-copy">
+          The current MVP strictly covers <strong>static image detection</strong> (JPG, JPEG, and PNG files up to 5 MB). Video and audio detection, user accounts, login systems, and mandatory persistent detection history are outside this initial MVP scope.
+        </p>
+      </section>
+
+      <!-- 2. Technology Stack -->
+      <section class="card panel animate-in delay-1" aria-labelledby="stack-heading">
+        <h2 id="stack-heading" class="about-card-title">
+          <span class="about-icon-badge" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </span>
+          <span>Technology Stack</span>
+        </h2>
+        <ul class="stack-list">
+          <li class="stack-item">
+            <span class="stack-label">Frontend (current stage)</span>
+            <span class="stack-value">HTML5, CSS3, vanilla JavaScript</span>
+          </li>
+          <li class="stack-item">
+            <span class="stack-label">Backend &amp; API (future integration)</span>
+            <span class="stack-value">Python, Flask</span>
+          </li>
+          <li class="stack-item">
+            <span class="stack-label">AI / Deep Learning (future integration)</span>
+            <span class="stack-value">PyTorch</span>
+          </li>
+          <li class="stack-item">
+            <span class="stack-label">Image Processing</span>
+            <span class="stack-value">OpenCV and/or Pillow</span>
+          </li>
+          <li class="stack-item">
+            <span class="stack-label">Model Training Environment</span>
+            <span class="stack-value">Google Colab</span>
+          </li>
+          <li class="stack-item">
+            <span class="stack-label">Storage</span>
+            <span class="stack-value">Temporary local files; SQLite optional</span>
+          </li>
+          <li class="stack-item">
+            <span class="stack-label">Version Control</span>
+            <span class="stack-value">Git and GitHub</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 3. Problem Statement -->
+      <section class="card panel animate-in delay-2" aria-labelledby="problem-heading">
+        <h2 id="problem-heading" class="about-card-title">
+          <span class="about-icon-badge" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+          </span>
+          <span>Problem Statement</span>
+        </h2>
+        <p class="about-copy">
+          Modern AI tools make it easy to generate and alter photographs, videos, and audio recordings, making it increasingly difficult for everyday users, educators, journalists, and cybersecurity teams to tell authentic media apart from manipulated content.
+        </p>
+        <p class="about-copy">
+          Many existing detection tools are fragmented across separate websites and come with barriers around pricing, accessibility, privacy, transparency, and reliability—while newer deepfake generation methods continue to challenge older detectors.
+        </p>
+      </section>
+
+      <!-- 4. Proposed Solution -->
+      <section class="card panel animate-in delay-2" aria-labelledby="solution-heading">
+        <h2 id="solution-heading" class="about-card-title">
+          <span class="about-icon-badge" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+          </span>
+          <span>Proposed Solution</span>
+        </h2>
+        <p class="about-copy">
+          This project provides a single, clean, open-source web interface where users can upload an image and receive a transparent prediction alongside a confidence score, model metadata, and clear reliability disclaimers—without paying for commercial detection APIs or creating an account.
+        </p>
+        <p class="about-copy">
+          During the current frontend stage, the interface is ready to integrate with <code class="inline-code">POST /api/analyze</code> on a Python Flask server running a genuinely trained PyTorch image classifier locally. Video-frame and audio detection remain planned future extensions and are not implemented in this MVP.
+        </p>
+      </section>
+
+      <!-- 5. Detection Model Information -->
+      <section class="card panel animate-in delay-3" aria-labelledby="model-heading">
+        <h2 id="model-heading" class="about-card-title">
+          <span class="about-icon-badge" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+              <rect x="9" y="9" width="6" height="6"></rect>
+              <line x1="9" y1="1" x2="9" y2="4"></line>
+              <line x1="15" y1="1" x2="15" y2="4"></line>
+              <line x1="9" y1="20" x2="9" y2="23"></line>
+              <line x1="15" y1="20" x2="15" y2="23"></line>
+              <line x1="20" y1="9" x2="23" y2="9"></line>
+              <line x1="20" y1="14" x2="23" y2="14"></line>
+              <line x1="1" y1="9" x2="4" y2="9"></line>
+              <line x1="1" y1="14" x2="4" y2="14"></line>
+            </svg>
+          </span>
+          <span>Detection Model Information</span>
+        </h2>
+        <p class="about-copy">
+          The frontend connects to a trained binary image-classification model via the Flask API and displays its returned category (<code class="inline-code">Genuine</code> or <code class="inline-code">Potentially Manipulated</code>) and confidence score between 0 and 1. Unconfirmed details will be populated after model training and export.
+        </p>
+        <table class="details-table">
+          <caption class="sr-only">Detection model specification</caption>
+          <tbody>
+            <tr>
+              <th scope="row">Model name</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Model architecture</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Model version</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Input resolution &amp; preprocessing</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Supported categories</th>
+              <td>Genuine, Potentially Manipulated</td>
+            </tr>
+            <tr>
+              <th scope="row">Uncertainty notice threshold</th>
+              <td>Below 70% (0.70) confidence score</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- 6. Dataset and Evaluation Metrics -->
+      <section class="card panel animate-in delay-3" aria-labelledby="dataset-heading">
+        <h2 id="dataset-heading" class="about-card-title">
+          <span class="about-icon-badge" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+          </span>
+          <span>Dataset &amp; Evaluation Metrics</span>
+        </h2>
+        <p class="about-copy">
+          Evaluation metrics will be published here after dataset finalisation, model training in Google Colab, and held-out test evaluation. No placeholder or estimated scores are shown. Candidate public datasets referenced during planning (subject to licence review) include CIFAKE and 140k Real and Fake Faces.
+        </p>
+        <table class="details-table">
+          <caption class="sr-only">Dataset and evaluation metrics</caption>
+          <tbody>
+            <tr>
+              <th scope="row">Training &amp; validation dataset</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Dataset size &amp; split</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Accuracy</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Precision</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Recall</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+            <tr>
+              <th scope="row">F1-score</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Confusion matrix &amp; ROC-AUC</th>
+              <td><span class="tba-badge">To be added</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- 7. Project Limitations -->
+      <section class="card panel about-span-full animate-in delay-4" aria-labelledby="limitations-heading">
+        <h2 id="limitations-heading" class="about-card-title">
+          <span class="about-icon-badge" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+              <line x1="12" y1="9" x2="12" y2="13"></line>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+          </span>
+          <span>Project Limitations</span>
+        </h2>
+        <ol class="clean-list">
+          <li><strong>Image-only MVP scope:</strong> This initial version analyses static JPG, JPEG, and PNG images only. Video and audio deepfake detection are planned future extensions and are not implemented here.</li>
+          <li><strong>Training data dependency:</strong> Model performance depends heavily on the quality, diversity, and licence-compliant balance of the training dataset.</li>
+          <li><strong>Evolving generation techniques:</strong> Newly released AI generators and editing tools not seen during training may reduce detection accuracy.</li>
+          <li><strong>False positives and false negatives:</strong> Genuine images may occasionally be flagged as manipulated, and manipulated images may be missed as genuine.</li>
+          <li><strong>Confidence score is not proof:</strong> A model confidence score reflects internal prediction scoring, not guaranteed accuracy or a calibrated probability of authenticity.</li>
+          <li><strong>Image quality sensitivity:</strong> Compression, resizing, screenshots, filters, and cropping can remove visual cues useful to the classifier.</li>
+          <li><strong>No legal or forensic certification:</strong> The system is intended for preliminary screening and educational use—not legal evidence, forensic certification, or standalone journalistic verification.</li>
+        </ol>
+      </section>
+
+      <!-- 8. Responsible AI Disclaimer -->
+      <section class="card panel disclaimer-panel about-span-full animate-in delay-4" aria-labelledby="disclaimer-heading">
+        <h2 id="disclaimer-heading" class="about-card-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+            <line x1="12" y1="9" x2="12" y2="13"></line>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+          <span>Responsible AI Disclaimer</span>
+        </h2>
+        <p class="about-copy">
+          All predictions generated by the Multimedia Deepfake Detection System are <strong>AI-based estimates, not proof of authenticity or manipulation</strong>. Never rely solely on this tool to make high-stakes legal, academic, journalistic, or security decisions. Always corroborate suspicious media with independent human review and trusted primary sources.
+        </p>
+        <p class="about-copy">
+          <strong>Privacy &amp; transparency:</strong> No login or personal information is required to use this tool. Uploaded images are meant to be handled temporarily during analysis and deleted after processing. When the Flask backend is not connected, this frontend refuses to generate fake predictions and clearly displays a <em>Backend not connected</em> notice.
+        </p>
+        <div class="about-cta">
+          <a href="index.html" class="btn btn-primary">Back to Image Deepfake Check</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Multimedia Deepfake Detection System &middot; Image-only MVP</p>
+      <p><a href="index.html">Analyse an image</a></p>
+    </div>
+  </footer>
+
+  <!-- Visual-only Ambient Background Effects -->
+  <script src="js/effects.js"></script>
+</body>
+</html>

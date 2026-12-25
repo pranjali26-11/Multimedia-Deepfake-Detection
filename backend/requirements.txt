@@ -1,0 +1,13 @@
+# Core Backend Dependencies (Image-only MVP)
+Flask>=3.0,<4.0
+Flask-CORS>=4.0,<6.0
+Pillow>=10.0,<13.0
+
+# Optional / Future Model Training & Inference Dependencies
+# Uncomment when integrating your trained PyTorch image classifier:
+# torch>=2.1
+# torchvision>=0.16
+# opencv-python>=4.8
+
+# Optional Testing Tool (tests also run via built-in python -m unittest)
+# pytest>=8.0

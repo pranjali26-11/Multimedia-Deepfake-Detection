@@ -1,0 +1,68 @@
+{
+  "model_name": "ImageDeepfakeClassifier",
+  "model_version": "1.0",
+  "architecture": "resnet18",
+  "best_epoch": 13,
+  "input_size": [
+    224,
+    224
+  ],
+  "normalization": {
+    "source": "imagenet",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "class_to_idx": {
+    "real": 0,
+    "fake": 1
+  },
+  "idx_to_class": {
+    "0": "genuine",
+    "1": "potentially_manipulated"
+  },
+  "test_counts": {
+    "real": 470,
+    "fake": 500
+  },
+  "test_total": 970,
+  "metrics": {
+    "accuracy": 0.960825,
+    "precision_fake": 0.963855,
+    "recall_fake": 0.96,
+    "f1_fake": 0.961924,
+    "precision_macro": 0.960741,
+    "recall_macro": 0.960851,
+    "f1_macro": 0.960792,
+    "roc_auc": 0.992881
+  },
+  "confusion_matrix": {
+    "labels": [
+      "real (0)",
+      "fake (1)"
+    ],
+    "matrix": [
+      [
+        452,
+        18
+      ],
+      [
+        20,
+        480
+      ]
+    ],
+    "tn": 452,
+    "fp": 18,
+    "fn": 20,
+    "tp": 480
+  },
+  "classification_report_text": "                                precision    recall  f1-score   support\n\n                real (genuine)     0.9576    0.9617    0.9597       470\nfake (potentially_manipulated)     0.9639    0.9600    0.9619       500\n\n                      accuracy                         0.9608       970\n                     macro avg     0.9607    0.9609    0.9608       970\n                  weighted avg     0.9608    0.9608    0.9608       970\n",
+  "disclaimer": "Evaluation metrics reflect performance on this specific benchmark test split only and do not guarantee real-world deepfake detection reliability against unseen generators, heavy compression, or out-of-domain media."
+}

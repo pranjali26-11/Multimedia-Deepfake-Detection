@@ -1,0 +1,2 @@
+# Trained model checkpoints (.pth) and generated evaluation artefacts are saved here
+# after running Stage 4 training on Google Colab GPU.
